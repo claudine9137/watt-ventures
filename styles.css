@@ -201,3 +201,85 @@ a:focus-visible, .btn:focus-visible{outline:2px solid var(--amber); outline-offs
   html{scroll-behavior:auto;}
   *{transition:none !important;}
 }
+
+/* Four-page update */
+.section h2{color:var(--navy);}
+.section.delivery h2{color:#fff;}
+.site-nav a{white-space:nowrap;}
+.site-nav .nav-cta{padding:9px 18px;}
+.banner-sub{color:#D6DAEA; font-size:1.1rem; margin-top:14px;}
+.trust-three{display:grid; grid-template-columns:repeat(3,auto); justify-content:space-around;}
+.trust-three > div{display:flex; align-items:center; gap:14px;}
+.text-link{font-weight:600; color:var(--blue); border-bottom:2px solid var(--amber); padding-bottom:2px;}
+.text-link:hover{color:var(--navy);}
+.audience, .options{background:#fff;}
+.audience h2, .buying h2, .range h2, .options h2{font-size:1.9rem; margin-bottom:28px;}
+.three-col{display:grid; grid-template-columns:repeat(3,1fr); gap:40px;}
+.three-col h3{color:var(--navy); font-size:1.25rem; margin-bottom:10px;}
+.three-col p{color:var(--ink-soft);}
+.delivery .btn{margin-top:28px;}
+.range{background:#fff;}
+.range-table{width:100%; border-collapse:collapse; margin-bottom:18px;}
+.range-table th, .range-table td{text-align:left; padding:14px 0; border-bottom:1px solid var(--line); vertical-align:top;}
+.range-table thead th{font-size:0.9rem; color:var(--ink-soft); font-weight:500;}
+.range-table tbody th{font-weight:600; color:var(--navy); padding-right:24px;}
+.range-table tbody th span{display:block; font-weight:400; font-size:0.93rem; color:var(--ink-soft);}
+.range-table td{width:36%;}
+.state-list{list-style:none; display:flex; flex-wrap:wrap; justify-content:center; gap:14px;}
+.state-list li{
+  font-family:'Oswald',sans-serif; font-weight:600; font-size:1.3rem; color:var(--navy);
+  background:#fff; border:1px solid var(--line); padding:20px 30px;
+}
+.state-note{max-width:640px; margin:34px auto 0; text-align:center;}
+.state-note a{color:var(--blue); text-decoration:underline;}
+.contact-card p:last-child{margin-bottom:0;}
+@media (max-width: 860px){
+  .three-col{grid-template-columns:1fr; gap:26px;}
+}
+@media (max-width: 640px){
+  .header-inner{flex-direction:column; gap:12px;}
+  .site-nav{gap:10px; width:100%; justify-content:space-between;}
+  .site-nav a{font-size:0.9rem;}
+  .site-nav .nav-cta{padding:8px 10px;}
+  .section{padding:56px 0;}
+  .trust-three{grid-template-columns:1fr; justify-content:center; gap:18px;}
+  .trust-three .trust-number{min-width:86px;}
+}
+@media (max-width: 400px){
+  .site-nav{flex-wrap:wrap; justify-content:center; gap:10px 16px;}
+}
+
+/* Product photos */
+.ph{margin:0; position:relative;}
+.ph img{width:100%; height:100%; object-fit:cover;}
+.hero-split{background:var(--navy); display:grid; grid-template-columns:1fr 1fr; min-height:560px;}
+.hero-text{color:#fff; padding:64px 48px 64px max(28px, calc((100vw - 1160px)/2 + 28px)); align-self:center;}
+.hero-text h1{color:#fff; font-size:clamp(2.3rem, 4.4vw, 3.6rem);}
+.hero-photo{min-height:100%;}
+.hero-photo img{position:absolute; inset:0; object-position:42% 50%;}
+.section .sec-h{font-size:1.9rem; margin-bottom:12px;}
+.sec-sub{max-width:640px; margin-bottom:32px;}
+.type-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:32px 24px;}
+.type-grid .ph{aspect-ratio:4/3; overflow:hidden; border:1px solid var(--line);}
+.type-card h3{color:var(--navy); font-size:1.3rem; margin:16px 0 4px;}
+.type-card p{color:var(--ink-soft);}
+.more{margin-top:32px;}
+.inside{background:#fff;}
+.delivery-split{background:var(--navy-soft); display:grid; grid-template-columns:3fr 2fr;}
+.delivery-split .ph{aspect-ratio:5/2; min-height:100%;}
+.delivery-text{padding:48px 40px; align-self:center;}
+.delivery-text h2{color:#fff; font-size:1.9rem; margin-bottom:14px;}
+.delivery-text p{color:#D6DAEA; font-size:1.08rem;}
+.delivery-text .btn{margin-top:24px;}
+.outrigger-grid{display:grid; grid-template-columns:300px 1fr; gap:56px; align-items:center;}
+.outrigger-grid video{width:100%; display:block; background:var(--navy);}
+.options{border-top:1px solid var(--line);}
+@media (max-width: 860px){
+  .hero-split, .delivery-split{grid-template-columns:1fr;}
+  .hero-text{padding:48px 28px;}
+  .hero-photo{order:-1; aspect-ratio:4/3;}
+  .type-grid{grid-template-columns:1fr 1fr;}
+  .outrigger-grid{grid-template-columns:1fr; gap:28px;}
+  .outrigger-grid video{max-width:300px;}
+}
+@media (max-width: 560px){ .type-grid{grid-template-columns:1fr;} }
