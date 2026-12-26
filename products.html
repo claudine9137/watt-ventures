@@ -20,7 +20,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=3">
 <style>.walkaround{max-width:848px; margin:48px auto 0;} .walkaround h3{color:var(--navy); font-size:1.3rem; margin-bottom:16px;} .walkaround video{display:block; width:100%; height:auto; background:var(--navy);}</style>
-<style>.type-wide{grid-column:1/-1; display:grid; grid-template-columns:repeat(3,1fr); column-gap:24px; row-gap:0;} .type-wide > div{grid-column:1/-1;} @media (max-width:860px){.type-wide{grid-template-columns:1fr 1fr;}} @media (max-width:560px){.type-wide{grid-template-columns:1fr;} .type-wide figure + figure{margin-top:16px;}}</style>
+<style>.type-wide{grid-column:1/-1; display:grid; grid-template-columns:repeat(3,1fr); column-gap:24px; row-gap:0;} .type-wide > div{grid-column:1/-1;} @media (max-width:860px){.type-wide{grid-template-columns:1fr 1fr;} .type-wide figure:nth-of-type(3){margin-top:24px;}} @media (max-width:560px){.type-wide{grid-template-columns:1fr;} .type-wide figure + figure,.type-wide figure:nth-of-type(3){margin-top:16px;}}</style>
+<style>.dot-truck{max-width:720px;}</style>
+<style>.opt-note{margin-top:24px; color:var(--navy); font-weight:600;}</style>
+<style>.opt-media{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:32px;} .opt-media figure{margin:0;} .opt-media img,.opt-media video{display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; background:var(--navy);} .opt-media figcaption{margin-top:12px; color:var(--navy); font-weight:600;} .opt-media figcaption span{display:block; color:var(--ink-soft); font-weight:400;} @media (max-width:560px){.opt-media{grid-template-columns:1fr;}}</style>
 </head>
 <body>
 
@@ -49,7 +52,7 @@
 
 <section class="section cards">
   <div class="wrap">
-    <div class="type-grid"><div class="type-card"><figure class="ph "><img src="images/catalog-crane.jpg" alt="Crane bodies"></figure><h3>Crane bodies</h3><p>Reinforced to carry a crane, with side compartments.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-walk-in.jpg" alt="Walk-in bodies"></figure><h3>Walk-in bodies</h3><p>Full-height covered storage with rear doors.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-flatbed.jpg" alt="Flatbeds with side boxes, hauler bodies and skirted decks"></figure><h3>Flatbeds with side boxes, hauler bodies and skirted decks</h3><p>Open decks with storage built in.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-service.jpg" alt="Service bodies"></figure><h3>Service bodies</h3><p>Side compartments with an open center bay.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-tool-drawers.jpg" alt="Bodies with tool drawers"></figure><h3>Bodies with tool drawers</h3><p>Drawer stacks and shelving behind lockable doors.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-enclosed.jpg" alt="Enclosed bodies"></figure><h3>Enclosed bodies</h3><p>Raised covered storage for pickups.</p></div><div class="type-card type-wide"><figure class="ph"><img src="images/catalog-slip-in-open.jpg" alt="Slip-in body for a pickup, rear door open"></figure><figure class="ph"><img src="images/catalog-slip-in-closed.jpg" alt="Slip-in body for a pickup, rear door closed"></figure><div><h3>Slip-in bodies</h3><p>Slips into a pickup bed, with a lift-up rear door.</p></div></div></div>
+    <div class="type-grid"><div class="type-card"><figure class="ph "><img src="images/catalog-crane.jpg" alt="Crane bodies"></figure><h3>Crane bodies</h3><p>Reinforced to carry a crane, with side compartments.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-walk-in.jpg" alt="Walk-in bodies"></figure><h3>Walk-in bodies</h3><p>Full-height covered storage with rear doors.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-flatbed.jpg" alt="Flatbeds with side boxes, hauler bodies and skirted decks"></figure><h3>Flatbeds with side boxes, hauler bodies and skirted decks</h3><p>Open decks with storage built in.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-service.jpg" alt="Service bodies"></figure><h3>Service bodies</h3><p>Side compartments with an open center bay.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-tool-drawers.jpg" alt="Bodies with tool drawers"></figure><h3>Bodies with tool drawers</h3><p>Drawer stacks and shelving behind lockable doors.</p></div><div class="type-card"><figure class="ph "><img src="images/catalog-enclosed.jpg" alt="Enclosed bodies"></figure><h3>Enclosed bodies</h3><p>Raised covered storage for pickups.</p></div><div class="type-card type-wide"><figure class="ph"><img src="images/catalog-slip-in-open.jpg" alt="Slip-in body for a pickup, rear door open"></figure><figure class="ph"><img src="images/catalog-slip-in-closed.jpg" alt="Slip-in body for a pickup, rear door closed"></figure><figure class="ph"><img src="images/catalog-slip-in-tray.jpg" alt="Slip-in body with the side door open and a wooden tray pulled out"></figure><div><h3>Slip-in Bodies/Tool Crib</h3><p>Slips into a pickup bed, with a lift-up rear door. Also shown with a side door and slide-out tray.</p></div></div></div>
   </div>
 </section>
 
@@ -59,7 +62,7 @@
     <table class="range-table">
       <thead><tr><th scope="col">Body type</th><th scope="col">Lengths</th></tr></thead>
       <tbody>
-      <tr><th scope="row">Crane bodies<span>Steel, with aluminum available in some sizes. Manual or hydraulic outriggers on larger bodies.</span></th><td>8&prime;, 9&prime;, 11&prime; and 14&prime;</td></tr>
+      <tr><th scope="row">Crane bodies<span>Reinforced and designed for any manufacturer&rsquo;s cranes. Steel, with aluminum available in a variety of sizes. Manual or hydraulic outriggers on larger bodies.</span></th><td>8&prime;, 9&prime;, 11&prime; and 14&prime;</td></tr>
       <tr><th scope="row">Mechanic bodies</th><td>9&prime; and 11&prime;</td></tr>
       <tr><th scope="row">Service bodies</th><td>8&prime;</td></tr>
       <tr><th scope="row">Walk-in bodies</th><td>9&prime; to 14&prime;</td></tr>
@@ -124,6 +127,10 @@
       <h3>See it in 40 seconds</h3>
       <video controls playsinline preload="none" width="848" height="478" poster="images/walkaround.jpg" src="images/walkaround.mp4" aria-label="Captioned walkaround of a truck body showing shelves, drawers, storage tunnel, rear bumper and fold-down tailgate"></video>
     </div>
+    <div class="walkaround dot-truck">
+      <h3>DOT work truck</h3>
+      <video controls playsinline preload="none" width="720" height="540" poster="images/dot-truck.jpg" src="images/dot-truck.mp4" aria-label="Captioned video of a white pickup with a black flatbed, side toolboxes, headache rack, light bar and warning lights"></video>
+    </div>
   </div>
 </section>
 
@@ -146,7 +153,14 @@
       <li>Sliding roofs</li>
       <li>Auxiliary fuel tanks</li>
       <li>Liftgates</li>
+      <li>Running boards</li>
+      <li>LED tail lights</li>
     </ul>
+    <p class="opt-note">All-aluminum bodies are available upon request.</p>
+    <div class="opt-media">
+      <figure><img src="images/running-board.jpg" width="1200" height="675" loading="lazy" alt="Diamond-plate running board below the door of a white truck"><figcaption>Running boards</figcaption></figure>
+      <figure><video controls loop muted playsinline preload="none" width="960" height="540" poster="images/led-tail-lights.jpg" src="images/led-tail-lights.mp4" aria-label="LED tail lights flashing amber on a rear bumper"></video><figcaption>LED tail lights<span>Strobe lights and different colors available.</span></figcaption></figure>
+    </div>
   </div>
 </section>
 
