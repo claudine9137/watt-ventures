@@ -264,6 +264,7 @@ a:focus-visible, .btn:focus-visible{outline:2px solid var(--amber); outline-offs
 .type-card h3{color:var(--navy); font-size:1.3rem; margin:16px 0 4px;}
 .type-card p{color:var(--ink-soft);}
 .more{margin-top:32px;}
+.brochure-link{margin-top:16px;}
 .inside{background:#fff;}
 .delivery-split{background:var(--navy-soft); display:grid; grid-template-columns:3fr 2fr;}
 .delivery-split .ph{aspect-ratio:5/2; min-height:100%;}
